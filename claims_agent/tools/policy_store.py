@@ -54,7 +54,7 @@ class PolicyStore:
             # not a guess.
             return None, 0.0
 
-        if len(candidates) == 1 and not query_text:
+        if len(candidates) == 1:
             # Only one candidate and nothing to disambiguate with — still
             # score it against its own procedure code so callers get a
             # real confidence number, not a hardcoded 1.0.
